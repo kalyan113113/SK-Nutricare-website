@@ -19,6 +19,7 @@ nav{background:#c0165a;padding:16px 5%;display:flex;align-items:center;justify-c
 .body{font-size:15px;color:#374151;line-height:1.75;margin-bottom:8px}
 .bullet{font-size:15px;color:#374151;line-height:1.75;padding-left:16px;position:relative;margin-bottom:4px}
 .bullet::before{content:'•';position:absolute;left:0;color:#c0165a}
+.body a,.bullet a{color:#c0165a}
 .footer{text-align:center;margin-top:32px;padding-top:24px;border-top:1px solid #f5e0e8}
 .footer p{font-size:13px;color:#aaa;margin-bottom:4px}
 </style>
@@ -40,17 +41,18 @@ nav{background:#c0165a;padding:16px 5%;display:flex;align-items:center;justify-c
   <div class="section">
     <div class="section-title">2. Information We Collect</div>
     <p class="body">We collect the following information, most of it directly from you when you sign up and use the app:</p>
-    <p class="bullet">Account details: name, email address, phone number (required when you sign up), gender and date of birth. You sign in with a one-time code (OTP) sent to your email, or with Google or Apple (Apple sign-in is available on iPhone).</p>
+    <p class="bullet">Account details: name, email address, phone number (required when you sign up), gender, date of birth and age, and a unique user ID that we assign to your account. You sign in with a one-time code (OTP) sent to your email, or with Google or Apple (Apple sign-in is available on iPhone).</p>
     <p class="bullet">Body and health profile: height, weight, goal weight, activity level, health goal, medical conditions, allergies, pregnancy status, and lifestyle details such as smoking, alcohol, stress level, work type, and sleep and wake times.</p>
     <p class="bullet">Food and activity: diet preferences and restrictions, meals you log (food items, quantities and nutritional data), water intake, steps and activity, and sleep. Steps are counted by your phone's motion sensors (Motion &amp; Fitness on iPhone, physical activity on Android) and the daily totals are sent to our servers so you and your coach can see them. On Android, the app keeps a small notification showing your step count while it counts.</p>
     <p class="bullet">Health trackers: HbA1c readings; thyroid values (TSH, T3, T4), symptoms and your medication-reminder setting; period / menstrual cycle dates and symptoms; and mood, energy, stress and cravings. Each entry can include a date and notes.</p>
-    <p class="bullet">Progress photos and body measurements.</p>
-    <p class="bullet">Messages: chat messages with your coach and any images or PDF files you or your coach send in the chat.</p>
-    <p class="bullet">Coaching records: appointments (dates, times and consultation notes), notes, goals, follow-ups, reminders and diet plans prepared for you by your coach, and any rating or feedback you give about your coach.</p>
-    <p class="bullet">Payments: the plan you buy, amount, dates, payment method and transaction references. Online payments are handled by Razorpay; we do NOT see or store your card number, UPI PIN or banking passwords. When a payment link is created for you, your name, email and phone number are shared with Razorpay for that payment. All financial transactions are routed through our parent entity, Rudraksh Enterprises. Please note that transaction charges on your bank statements, UPI apps, or credit card bills will appear under the name "Rudraksh Enterprises".</p>
-    <p class="bullet">Device and sign-in activity: your push notification token, and a record of each sign-in (time, IP address, device or browser details and whether it succeeded). This helps us keep accounts secure.</p>
+    <p class="bullet">Photos and body measurements: your profile photo (optional, if you add one when you sign up), the progress photos you upload, and your body measurements.</p>
+    <p class="bullet">Messages and files: chat messages with your coach and any images or PDF files you or your coach send in the chat.</p>
+    <p class="bullet">Coaching records: appointments (dates, times and consultation notes), notes, goals, follow-ups, reminders and diet plans prepared for you by your coach (some are PDF files), and any rating or feedback you give about your coach.</p>
+    <p class="bullet">Payments and purchase history: the plans you buy, amounts, dates, payment method and transaction references, and a screenshot of your payment if our team attaches one as proof of payment. Online payments are handled by Razorpay; we do NOT see or store your card number, UPI PIN or banking passwords. When a payment link is created for you, your name, email and phone number are shared with Razorpay for that payment. All financial transactions are routed through our parent entity, Rudraksh Enterprises. Please note that transaction charges on your bank statements, UPI apps, or credit card bills will appear under the name "Rudraksh Enterprises".</p>
+    <p class="bullet">Device and sign-in activity: your push notification token (an identifier that lets us send notifications to your phone) and whether your phone is an iPhone or an Android; and a record of each sign-in (time, IP address, device or browser details and whether it succeeded). This helps us keep accounts secure and send you notifications.</p>
+    <p class="bullet">How you use the app: the time you were last active in the app, which our team uses to see how active clients are, and the records you create by using it (meals, water, steps, tracker entries, appointments and chat messages, described above).</p>
     <p class="bullet">Call records: when our team places a call to you through the app, we keep a record of the call (time, who called, the number or name called, how long it lasted, the outcome) and any notes our staff write about it. We store no call audio. TeleCMI, our telephony provider, may keep its own call records under its own privacy policy.</p>
-    <p class="bullet">App error and performance reports (see "Third-party services" below), which can include basic technical details about your device and what the app was doing when an error happened.</p>
+    <p class="bullet">App error, performance and diagnostic reports (see "Third-party services" below), which can include basic technical details about your device and what the app was doing when an error happened. To find and fix step-counting problems we also keep short diagnostic records of when a day's step count starts over (the date, the step counts involved and, when available, your phone type and app version) for 90 days.</p>
     <p class="bullet">Website visits: our website home page uses the Meta (Facebook) Pixel to measure advertising, and both website pages load fonts from Google Fonts. These services may receive your IP address and browser details when you visit.</p>
   </div>
 
@@ -67,6 +69,7 @@ nav{background:#c0165a;padding:16px 5%;display:flex;align-items:center;justify-c
     <p class="bullet">Process subscription payments and keep the business records the law requires</p>
     <p class="bullet">Send push notifications, in-app notices and emails such as reminders, appointment updates, sign-in codes and payment links</p>
     <p class="bullet">Let your coach know when it is your birthday</p>
+    <p class="bullet">Check that you are old enough to use the app (18 or over)</p>
     <p class="bullet">Keep accounts secure and find and fix errors in the app</p>
     <p class="body">We use your gender to decide which health trackers are shown to you, for example the period tracker.</p>
   </div>
@@ -112,7 +115,7 @@ nav{background:#c0165a;padding:16px 5%;display:flex;align-items:center;justify-c
   <div class="section" id="delete-account">
     <div class="section-title">8. Deleting Your Account &amp; Data Retention</div>
     <p class="body">We keep your data for as long as your account is active.</p>
-    <p class="body"><strong>To delete your account in the app:</strong> go to Profile and choose "Delete my account". This erases your personal data immediately, including your account, meals, water and activity logs, health trackers, progress photos and measurements, chat messages and uploaded files, notifications, sign-in history, plans and diet plans, goals, reminders and coach notes about you.</p>
+    <p class="body"><strong>To delete your account in the app:</strong> go to Profile and choose "Delete my account". This erases your personal data immediately, including your account, meals, water and activity logs, health trackers, progress photos and measurements, chat messages and uploaded files, notifications, sign-in history, step-count diagnostic records, plans and diet plans, goals, reminders and coach notes about you.</p>
     <p class="body"><strong>To request deletion by email:</strong> write to swetha.g@sknutricare.in with the subject "Account Deletion Request" and the email address you registered with. We process email requests as soon as we have received them and confirmed it is really you.</p>
     <p class="body">What we keep after deletion:</p>
     <p class="bullet">Payment, invoice and transaction records are retained as required by law. After you delete your account, your name, email and any notes are removed from them.</p>
@@ -136,21 +139,38 @@ nav{background:#c0165a;padding:16px 5%;display:flex;align-items:center;justify-c
 
   <div class="section">
     <div class="section-title">10. Children's Privacy</div>
-    <p class="body">Our services are open to anyone who wants to improve their health. If you are under 18, please use the app with the knowledge and consent of a parent or legal guardian. A parent or guardian can contact us at swetha.g@sknutricare.in to see, correct or delete a child's information, and we will act on the request.</p>
+    <p class="body">SK Nutricare™ is for adults aged 18 and over. We do not knowingly collect personal information from anyone under 18.</p>
+    <p class="body">When you sign up in the app you are asked to confirm that you are 18 years or older, and if the date of birth you enter shows that you are under 18 you cannot continue.</p>
+    <p class="body">If we learn that an account belongs to someone under 18, we will delete the account and its data (see section 8 for the few records we must keep, which are kept without your name).</p>
+    <p class="body">If you think a child under 18 has signed up, please email us at swetha.g@sknutricare.in with the email address of the account and we will act on it.</p>
+  </div>
+
+  <div class="section" id="international-users">
+    <div class="section-title">11. International Users</div>
+    <p class="body">SK Nutricare™ is operated from India by Rudraksh Enterprises, Hyderabad. If you use the app from another country, your information is sent to us in India and is processed in India.</p>
+    <p class="body"><strong>If you are in the United Kingdom or the European Union:</strong></p>
+    <p class="bullet">We process your health information (for example your medical conditions, health tracker entries and period data) on the basis of your explicit consent, which you give by choosing to enter it in the app.</p>
+    <p class="bullet">You can withdraw that consent at any time by deleting your account, which erases your personal data (see <a href="#delete-account">section 8</a>: in the app go to Profile and choose "Delete my account").</p>
+    <p class="bullet">Your information is transferred to India, where it is processed.</p>
+    <p class="bullet">You have the right to access your information, to have it corrected or deleted, and to object to how we use it. To use these rights, email swetha.g@sknutricare.in.</p>
+    <p class="bullet">You also have the right to complain to your local data protection authority, for example the Information Commissioner's Office (ICO) in the United Kingdom.</p>
+    <p class="body"><strong>If you are in the United States:</strong></p>
+    <p class="bullet">We collect your health information only with your consent.</p>
+    <p class="bullet">You can ask us for access to your information and for its deletion at any time, by emailing swetha.g@sknutricare.in or by deleting your account in the app (<a href="#delete-account">section 8</a>).</p>
   </div>
 
   <div class="section">
-    <div class="section-title">11. Health Data Disclaimer</div>
+    <div class="section-title">12. Health Data Disclaimer</div>
     <p class="body">The information provided in this app is for general wellness purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult your doctor before making significant dietary changes.</p>
   </div>
 
   <div class="section">
-    <div class="section-title">12. Changes to This Policy</div>
+    <div class="section-title">13. Changes to This Policy</div>
     <p class="body">We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last updated" date at the top of this page. Continued use of the app after changes means you accept the updated policy.</p>
   </div>
 
   <div class="section">
-    <div class="section-title">13. Contact Us</div>
+    <div class="section-title">14. Contact Us</div>
     <p class="body">Our contact for privacy questions, complaints and data requests is Dt. Swetha Gangadhari, Rudraksh Enterprises. We reply as soon as reasonably possible.</p>
     <p class="bullet">Name: Dt. Swetha Gangadhari, Rudraksh Enterprises</p>
     <p class="bullet">Email: swetha.g@sknutricare.in</p>
